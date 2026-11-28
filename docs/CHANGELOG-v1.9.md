@@ -2,6 +2,13 @@
 
 ## V1.9 — October 19, 2026
 
+### V1.9 follow-up fixes
+
+- Champion's Meeting refreshes the live opponent pool before every match. Removed the one-hour availability delay and public snapshot caching, including for previously waiting racers.
+- Only approved, completed 36-race careers enter matchmaking; rival teams still require three different characters. Failed refreshes stop the search instead of matching stale data.
+- Automated Veteran Racer uses the current racer catalog, including Vol.3 and future custom racers. Recreation raises NORMAL mood to GREAT before training, with optional stat bonuses, mood-scaled gains and saved mood.
+- Corrected the banner02 system title to Vol.2, preserving its exchange-point slot.
+
 ### Racers and Scout
 
 - Added YoumYim Assassin, Cleric, Joker, Swordmaster and Lightning Mage, with stable randomized base stats, the requested strategy grades and capitalized Pro/Con labels, textured rigs, portraits, procedural motion modes and English Linda name callouts.
