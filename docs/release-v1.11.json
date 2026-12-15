@@ -1,0 +1,107 @@
+{
+    "version": "V.1.11_161226_043823",
+    "generatedAtUtc": "2026-12-15T21:46:01.7968842Z",
+    "externalAssets": true,
+    "files": [
+        {
+            "file": "WebGL/audio-bgm.bundle",
+            "sha256": "58b5916e0f1da16911eb421d7b1efc787d09dae1559ee4f91e4fb45ab3da0407",
+            "bytes": 54096582
+        },
+        {
+            "file": "WebGL/audio-sfx.bundle",
+            "sha256": "5f4f0001e70f30a68ed414ff2cdf483c6db1e8413e627fff4a43985fbaaa60d1",
+            "bytes": 1022536
+        },
+        {
+            "file": "WebGL/characters-beta.bundle",
+            "sha256": "3fc0aaedb86f823c1b9360ad174d2be7c400ea8b2c3e975aa9af990ff73a57b1",
+            "bytes": 38576290
+        },
+        {
+            "file": "WebGL/characters-core.bundle",
+            "sha256": "2c4c5ccb20fd4a07ad6296a66b3d746b5d07300c2699f96f5005a94813a2ea5b",
+            "bytes": 27804454
+        },
+        {
+            "file": "WebGL/characters-vol1.bundle",
+            "sha256": "9fac1a27e5f8e3a9cb8da7424686d1a7dcad5849c23d5a95766aa5a278eef2a6",
+            "bytes": 75550168
+        },
+        {
+            "file": "WebGL/character-youmyim-assassin.bundle",
+            "sha256": "25c884c458617fed404f75f1e1d310925e0ddeb34d40d2f5115dd4c4ca66a4b3",
+            "bytes": 11762414
+        },
+        {
+            "file": "WebGL/character-youmyim-cleric.bundle",
+            "sha256": "cbd53da13fdd6657d3ffd8d1fea400eca2414236ee076fd249af14dc9f4067ef",
+            "bytes": 6939061
+        },
+        {
+            "file": "WebGL/character-youmyim-joker.bundle",
+            "sha256": "f3e0591969eb292f5d5013a88161450e3f9566e0577a0e67e2adcfcea4c035d8",
+            "bytes": 6216013
+        },
+        {
+            "file": "WebGL/character-youmyim-lightning-mage.bundle",
+            "sha256": "f7749995acc720001a828298820c29887ee80c4ae0ea4d88e42321b585eb9113",
+            "bytes": 5569171
+        },
+        {
+            "file": "WebGL/character-youmyim-swordmaster.bundle",
+            "sha256": "82fdfa236fc48a2ede9a0ed5cb0946a0c440b09593a30250e0ac423b9ef983ca",
+            "bytes": 5779512
+        },
+        {
+            "file": "Windows/audio-bgm.bundle",
+            "sha256": "bb96c6947a236d7940623573c987678b656c97bd42327e496af1708edb9a347e",
+            "bytes": 45245527
+        },
+        {
+            "file": "Windows/audio-sfx.bundle",
+            "sha256": "243945941ca1b247917b1437668b5caa85ff59f6121eaa11483d997f17ab8368",
+            "bytes": 901261
+        },
+        {
+            "file": "Windows/characters-beta.bundle",
+            "sha256": "8574f2200e422a05bd69de0739078c7db6bc4de25f1af3d9ac5d3674e8ed9cb7",
+            "bytes": 38529907
+        },
+        {
+            "file": "Windows/characters-core.bundle",
+            "sha256": "bda78dbcfe0bdd0100d2f60fbb925b4812566f6dcc82ae9d526b6b64cc8b1bfb",
+            "bytes": 26842818
+        },
+        {
+            "file": "Windows/characters-vol1.bundle",
+            "sha256": "1e5109891121ae3385e7f874e8f0215b0767c980b588ea49593525a9ff12caea",
+            "bytes": 75554429
+        },
+        {
+            "file": "Windows/character-youmyim-assassin.bundle",
+            "sha256": "b157784d9d4a31a2c0a854cca5cc90105b26c28a5794dd55bdb3ba543a169471",
+            "bytes": 11757219
+        },
+        {
+            "file": "Windows/character-youmyim-cleric.bundle",
+            "sha256": "7ad15a43389588c9064f14bfc00d326096bc9ee7541cef59e14c8a24e25a7667",
+            "bytes": 6938133
+        },
+        {
+            "file": "Windows/character-youmyim-joker.bundle",
+            "sha256": "b579d54330dc043ee48e0736091c27608a217e8c24e0e42e8a3edd481b153dee",
+            "bytes": 6214614
+        },
+        {
+            "file": "Windows/character-youmyim-lightning-mage.bundle",
+            "sha256": "493c5b809243a6b20397ddc6dba26f8adf1e44b1e8a1bddc14c7076835a5c5b7",
+            "bytes": 5567275
+        },
+        {
+            "file": "Windows/character-youmyim-swordmaster.bundle",
+            "sha256": "2cba6fc177fe09ba84702cc9af16a4332cca13f2843df9b5b13a00045977a549",
+            "bytes": 5772234
+        }
+    ]
+}
