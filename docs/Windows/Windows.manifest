@@ -1,6 +1,6 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.2f1
-CRC: 2985855009
+CRC: 2078314677
 HashAppended: 0
 AssetBundleManifest:
   AssetBundleInfos:
@@ -33,4 +33,37 @@ AssetBundleManifest:
       Dependencies: {}
     Info_9:
       Name: character-youmyim-lightning-mage.bundle
+      Dependencies: {}
+    Info_10:
+      Name: character-youmyim-spirit.bundle
+      Dependencies: {}
+    Info_11:
+      Name: character-youmyim-blind-boy.bundle
+      Dependencies: {}
+    Info_12:
+      Name: character-youmyim-silencer.bundle
+      Dependencies: {}
+    Info_13:
+      Name: character-youmyim-tanuki.bundle
+      Dependencies: {}
+    Info_14:
+      Name: character-youmyim-cult-leader.bundle
+      Dependencies: {}
+    Info_15:
+      Name: character-youmyim-strategist.bundle
+      Dependencies: {}
+    Info_16:
+      Name: character-youmyim-black-knight.bundle
+      Dependencies: {}
+    Info_17:
+      Name: character-youmyim-disease-queen.bundle
+      Dependencies: {}
+    Info_18:
+      Name: character-youmyim-forgotten-knight.bundle
+      Dependencies: {}
+    Info_19:
+      Name: character-youmyim-dj.bundle
+      Dependencies: {}
+    Info_20:
+      Name: character-youmyim-jumper.bundle
       Dependencies: {}

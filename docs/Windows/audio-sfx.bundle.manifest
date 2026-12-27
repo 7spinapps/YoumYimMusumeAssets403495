@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.2f1
-CRC: 2840959042
+CRC: 3409974199
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: e42d01d8886499ecc982bfd4b22e1890
+    Hash: 034d355e55d039d823d24447b4df36df
   TypeTreeHash:
     serializedVersion: 2
     Hash: 9a2ca7bdbd1871f7131daf57de908e0c
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: aeebe15da4eca9a99581440b9cc2da97
+    Hash: 4b9c47570306c09e51d095a16929c893
 HashAppended: 0
 ClassTypes:
 - Class: 83
@@ -19,6 +19,8 @@ SerializeReferenceClassIdentifiers: []
 Assets:
 - Assets/SFX/reward.mp3
 - Assets/SFX/foot3.mp3
+- Assets/SFX/animation.mp3
+- Assets/SFX/boost.mp3
 - Assets/SFX/foot1.mp3
 - Assets/SFX/winFeature.mp3
 - Assets/SFX/cheering.mp3
@@ -26,6 +28,7 @@ Assets:
 - Assets/SFX/gate.mp3
 - Assets/SFX/coinIncrease.mp3
 - Assets/SFX/trainingBtn.mp3
+- Assets/SFX/cut in.mp3
 - Assets/SFX/gate_start.wav
 - Assets/SFX/coinReceive.mp3
 - Assets/SFX/btn.mp3
