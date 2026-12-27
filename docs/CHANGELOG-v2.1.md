@@ -12,3 +12,4 @@
 - Improved character skinning and edge smoothing on WebGL. The game now fits the itch.io frame at 16:9.
 - Reduced live standings updates and removed repeated menu searches during races.
 - Added 25 lighter WebGL race meshes while retaining detailed close-ups. Optimized Grand Canyon mud, dust and distant racer animation for the 18-runner field.
+- Fixed the back of YoumYim Shielder’s head so his black hair covers the exposed face texture.
