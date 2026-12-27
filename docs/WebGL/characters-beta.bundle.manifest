@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.2f1
-CRC: 345796033
+CRC: 445919520
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 7bf2d3ceb6b7647935655d0a33217c13
+    Hash: 020b259177653908fdfba932aac199a9
   TypeTreeHash:
     serializedVersion: 2
     Hash: a26bb4dc01b83c1fc89f521b2519a75f
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: f036f81d94c1af85dd3b9468aa52ca0c
+    Hash: 469583e6e468fa145ce79f59446d91db
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -30,6 +30,9 @@ ClassTypes:
 SerializeReferenceClassIdentifiers: []
 Assets:
 - Assets/RemoteCharacters/HeroRuns/HeroModel.prefab
+- Assets/RemoteCharacters/BonusRacers/Emperor/WebRace.asset
+- Assets/RemoteCharacters/BonusRacers/Hero/WebRace.asset
+- Assets/RemoteCharacters/BonusRacers/Marmot/WebRace.asset
 - Assets/RemoteCharacters/BonusRacers/Shielder/Model.prefab
 - Assets/RemoteCharacters/BonusRacers/Marmot/Model.prefab
 - Assets/RemoteCharacters/BonusRacers/Hero/Model.prefab

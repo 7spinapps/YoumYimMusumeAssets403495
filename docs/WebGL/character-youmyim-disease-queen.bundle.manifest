@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.2f1
-CRC: 1746920694
+CRC: 2740491504
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: d64084dbbe3803c0ccee57e5e6a0921b
+    Hash: 3887acec643aede23e48736dbfa19be6
   TypeTreeHash:
     serializedVersion: 2
     Hash: 97045d010bbe0e878dca1c429d902a5f
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: ef2a3dd3af7e6d1ae9dd5af934cec34c
+    Hash: c28abf350fc54795eec8f7376ed9393d
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -34,4 +34,5 @@ ClassTypes:
 SerializeReferenceClassIdentifiers: []
 Assets:
 - Assets/RemoteCharacters/CustomRacers/youmyim-disease-queen/Model.prefab
+- Assets/RemoteCharacters/CustomRacers/youmyim-disease-queen/WebRace.asset
 Dependencies: []

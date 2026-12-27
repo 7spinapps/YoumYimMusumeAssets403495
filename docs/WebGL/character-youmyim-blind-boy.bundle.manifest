@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.2f1
-CRC: 1347328846
+CRC: 4098316261
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 2179170ef8ceaebef46102c8484f2125
+    Hash: 47f92a9bc88f8210db61c78c8f1cacca
   TypeTreeHash:
     serializedVersion: 2
     Hash: 97045d010bbe0e878dca1c429d902a5f
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 8a2b080b1a5051e4702ffeeb3565dfef
+    Hash: b2eb8c3903a9ee5ae97d3ed4a82e395a
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -33,5 +33,6 @@ ClassTypes:
   Script: {instanceID: 0}
 SerializeReferenceClassIdentifiers: []
 Assets:
+- Assets/RemoteCharacters/CustomRacers/youmyim-blind-boy/WebRace.asset
 - Assets/RemoteCharacters/CustomRacers/youmyim-blind-boy/Model.prefab
 Dependencies: []

@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.2f1
-CRC: 2787121518
+CRC: 2231843461
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: bd5178aaaf08ed84aee043166495fb8f
+    Hash: 1d17736a6f0b261d5a932ae8bce33d09
   TypeTreeHash:
     serializedVersion: 2
     Hash: a26bb4dc01b83c1fc89f521b2519a75f
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 7056f02dde7f9e9babfc127801c44116
+    Hash: c82acac89c19e7d33025ca6674b33792
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -30,4 +30,5 @@ ClassTypes:
 SerializeReferenceClassIdentifiers: []
 Assets:
 - Assets/RemoteCharacters/CustomRacers/youmyim-swordmaster/Model.prefab
+- Assets/RemoteCharacters/CustomRacers/youmyim-swordmaster/WebRace.asset
 Dependencies: []

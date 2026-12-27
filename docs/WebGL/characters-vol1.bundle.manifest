@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.2f1
-CRC: 313300694
+CRC: 1564149977
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 80938bc4bafb913332b282d16ac69899
+    Hash: 724c099a1ce691c3dabe7991d588f3c2
   TypeTreeHash:
     serializedVersion: 2
     Hash: a26bb4dc01b83c1fc89f521b2519a75f
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: f4fdb60516a74947d0e2eca9784c91cf
+    Hash: 0be2698fd519e8d8471324c8ade71a59
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -29,10 +29,16 @@ ClassTypes:
   Script: {instanceID: 0}
 SerializeReferenceClassIdentifiers: []
 Assets:
+- Assets/RemoteCharacters/BonusRacers/Trickster/WebRace.asset
 - Assets/RemoteCharacters/BonusRacers/Revenger/Model.prefab
+- Assets/RemoteCharacters/BonusRacers/Alchemist/WebRace.asset
 - Assets/RemoteCharacters/BonusRacers/Trickster/Model.prefab
 - Assets/RemoteCharacters/BonusRacers/Duelist/Model.prefab
 - Assets/RemoteCharacters/BonusRacers/Alchemist/Model.prefab
+- Assets/RemoteCharacters/BonusRacers/Duelist/WebRace.asset
+- Assets/RemoteCharacters/BonusRacers/Revenger/WebRace.asset
+- Assets/RemoteCharacters/BonusRacers/Archer/WebRace.asset
 - Assets/RemoteCharacters/BonusRacers/Capybara/Model.prefab
 - Assets/RemoteCharacters/BonusRacers/Archer/Model.prefab
+- Assets/RemoteCharacters/BonusRacers/Capybara/WebRace.asset
 Dependencies: []

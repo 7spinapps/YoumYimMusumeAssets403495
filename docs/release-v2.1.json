@@ -1,6 +1,6 @@
 {
-    "version": "V.2.1_281226_001111",
-    "generatedAtUtc": "2026-12-27T17:22:18.4941791Z",
+    "version": "V.2.1_281226_060327",
+    "generatedAtUtc": "2026-12-27T23:11:07.1799063Z",
     "externalAssets": true,
     "files": [
         {
@@ -15,8 +15,8 @@
         },
         {
             "file": "WebGL/characters-beta.bundle",
-            "sha256": "4b337ef4a4a342d203f44f300a5728f5ef2012b175d3e2f59aa607248a49ca9d",
-            "bytes": 45304760
+            "sha256": "19da501ca3c37d4e9b2f65952c660a99ad62ac424e7621b87c396068bf90a971",
+            "bytes": 47330923
         },
         {
             "file": "WebGL/characters-core.bundle",
@@ -25,88 +25,88 @@
         },
         {
             "file": "WebGL/characters-vol1.bundle",
-            "sha256": "93b3ea797e363fb42a178a0c4c1234a34037e3812db5e4ac99609bbe259e8c03",
-            "bytes": 89120935
+            "sha256": "edde6f558c87a5eb7b3de205026969deb79109e8651f2d21b89bf26ae2f4b066",
+            "bytes": 93425814
         },
         {
             "file": "WebGL/character-youmyim-assassin.bundle",
-            "sha256": "5e08d8cb9f1c5d5163436a0de16c02f1f119d1b649139b4acbd826fa8b24817a",
-            "bytes": 14375599
+            "sha256": "9dc0b3a4b9c97e70756e6018c8502b69e0400429c60edddd3882cf3734af3316",
+            "bytes": 15071878
         },
         {
             "file": "WebGL/character-youmyim-black-knight.bundle",
-            "sha256": "e346d8d591883aad8ae90b719b9bf1ba51178616f8938fd1e7a3096d961c2afa",
-            "bytes": 12869475
+            "sha256": "9feac48a12daaad0cae3c6eb8878e911b0f1791cc54d571f9a0a0d04575bf6f1",
+            "bytes": 13497531
         },
         {
             "file": "WebGL/character-youmyim-blind-boy.bundle",
-            "sha256": "d9820610a9c372733e2a93258a7d5fedc9464b1f66252cfe29c6abdb64a336ce",
-            "bytes": 8683429
+            "sha256": "2cf04e439236515eaf8515d25d1ca76b7fbb16af2a4bea2256ce6c5f089c3558",
+            "bytes": 9275107
         },
         {
             "file": "WebGL/character-youmyim-cleric.bundle",
-            "sha256": "49144155491b308e053fb521ea817246f5c02e79affb6049036a9d7ffbcee65b",
-            "bytes": 8352650
+            "sha256": "cfea28b34eae3f4eea60ef97d0cf6b9e470c5c414281140a617909d78c2370b4",
+            "bytes": 9017006
         },
         {
             "file": "WebGL/character-youmyim-cult-leader.bundle",
-            "sha256": "2337cf7bc9099825a5e7c6abe5b3a02c0d753a40cd345a2e508c110f25d7fb7c",
-            "bytes": 25724229
+            "sha256": "cb46232f96c9b59fcfc04b76b3fddf3a876dcca83b73103d763415905510a4f5",
+            "bytes": 26533878
         },
         {
             "file": "WebGL/character-youmyim-disease-queen.bundle",
-            "sha256": "a3fc7b36e7902b881a86fde6a185ef853f5034c859eacb014934eccb585d62ea",
-            "bytes": 24111391
+            "sha256": "1ee28b85ec013014be8b4b2799c383fdbb43d23a01dce6a2ed4518e0bae5b9e6",
+            "bytes": 24787058
         },
         {
             "file": "WebGL/character-youmyim-dj.bundle",
-            "sha256": "b045787d4f5e179ef60986dc71090752536e5f439883445b10de08d9441d252c",
-            "bytes": 26780425
+            "sha256": "73b6533c7d4470b52d38ac2f479cdf5a7915eebeb66393869ea211b376f67ff6",
+            "bytes": 27653992
         },
         {
             "file": "WebGL/character-youmyim-forgotten-knight.bundle",
-            "sha256": "118e10307528964813fa0f4b70c6ab406662ebb3153ad9a7a84c8d6e0924fa2f",
-            "bytes": 16386562
+            "sha256": "8c6b2667b79ed2ad8cca332bfeaf5b32e838f370e9f1f1fe829f28c9b16f6d8e",
+            "bytes": 17011525
         },
         {
             "file": "WebGL/character-youmyim-joker.bundle",
-            "sha256": "5a3cc2a11c136c72702106db4563a509c853e5a119e1993c27d71ebaa5c2dfc6",
-            "bytes": 8013507
+            "sha256": "f4a72d8020125c7e71438aaf2592dc774eca5006f6401de7037d5f65ae7b89f9",
+            "bytes": 8658876
         },
         {
             "file": "WebGL/character-youmyim-jumper.bundle",
-            "sha256": "9b7d32584aa88d613993d1a6e57637604e5fc58fb8ea767ddd0ed7b463521561",
-            "bytes": 11298026
+            "sha256": "1b1431f0d86e3611bd3e1c39144b2c7e06ebeb9399089510b7b2c767ef593867",
+            "bytes": 11907643
         },
         {
             "file": "WebGL/character-youmyim-lightning-mage.bundle",
-            "sha256": "8bd0817fc925533d9c2d983335273d4d0d125e164d3bc6ed71eae60b2c3b0c6c",
-            "bytes": 7390758
+            "sha256": "2fe19ababa1ae0ec943a63f20731b27f3600df9372f97c3a03210daa5b3e4a78",
+            "bytes": 8091726
         },
         {
             "file": "WebGL/character-youmyim-silencer.bundle",
-            "sha256": "b5eff2ea70157ab7c128c89152954a4ba8b1a59c6b4d40dde58326f4976654b0",
-            "bytes": 16811647
+            "sha256": "5831795ba47ec9f0a1884d6d339699b7b9a12d5d8efe824450461feddeb4ff06",
+            "bytes": 17458782
         },
         {
             "file": "WebGL/character-youmyim-spirit.bundle",
-            "sha256": "9288b2afa17e003aeaf9d1599b388ce6a3497c36334d6c6d45cff4587513bd47",
-            "bytes": 24494390
+            "sha256": "8c9f72f287a52fc909644028dc4323663bd43c58461ebb744568f50642218849",
+            "bytes": 25237988
         },
         {
             "file": "WebGL/character-youmyim-strategist.bundle",
-            "sha256": "04ebeb9e1bbcc5d22879efd430a6add063f97c6cb2e1b6d081b3015583869480",
-            "bytes": 34478839
+            "sha256": "501e46da85d88cf49b185283096e1624dbfa64435036bc8a01ec16316927b1f1",
+            "bytes": 36031765
         },
         {
             "file": "WebGL/character-youmyim-swordmaster.bundle",
-            "sha256": "b31294147656028eb2ee1893f235a1dfe35b8b76546ca52baf3b7a4c4831745d",
-            "bytes": 7667798
+            "sha256": "d5d0d741cfaf3dee0bf359534ced6209d6f632b8ce34cfcea10a352799ac5208",
+            "bytes": 8304964
         },
         {
             "file": "WebGL/character-youmyim-tanuki.bundle",
-            "sha256": "594cad29db7f920aac0e76eca6dae66fc24444667556bd02d001aff760f35f75",
-            "bytes": 27482080
+            "sha256": "e6163a75e6852e4417e4abfa4abd7b4d280336c30d01fa003b0b8443ba74d5cd",
+            "bytes": 28402459
         },
         {
             "file": "Windows/audio-bgm.bundle",
@@ -175,8 +175,8 @@
         },
         {
             "file": "Windows/character-youmyim-joker.bundle",
-            "sha256": "e55ccf990834fd1845599608ca0226f5cdd75abb2df065ee19ea03b4d80d4184",
-            "bytes": 8007867
+            "sha256": "f7d42cbad3c7b41ec6910aff8060106a3f1c47424d55ad8c32ba970cf6efb936",
+            "bytes": 8006376
         },
         {
             "file": "Windows/character-youmyim-jumper.bundle",

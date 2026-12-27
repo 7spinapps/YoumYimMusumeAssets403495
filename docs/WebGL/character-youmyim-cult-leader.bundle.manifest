@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.2f1
-CRC: 2221723131
+CRC: 771234045
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 3b4200fca1d9fad4dba4f38666fa60a5
+    Hash: 822f27668f09b6b2c85d8ebbec221e14
   TypeTreeHash:
     serializedVersion: 2
     Hash: 97045d010bbe0e878dca1c429d902a5f
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 0c21babe018fee6866ca55f6adb3d409
+    Hash: 599d6cd9d191643da7714cbaa2db28a9
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -34,4 +34,5 @@ ClassTypes:
 SerializeReferenceClassIdentifiers: []
 Assets:
 - Assets/RemoteCharacters/CustomRacers/youmyim-cult-leader/Model.prefab
+- Assets/RemoteCharacters/CustomRacers/youmyim-cult-leader/WebRace.asset
 Dependencies: []

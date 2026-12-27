@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.2f1
-CRC: 2723047879
+CRC: 3048579004
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 501d8426f5d507aa6c782fcb2677805c
+    Hash: dd9e95b294fa5c97b07d2d868c03b5ba
   TypeTreeHash:
     serializedVersion: 2
     Hash: 97045d010bbe0e878dca1c429d902a5f
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 6db1712e6fd7c5a0a4826721915afd2a
+    Hash: 4e6390db510fef2b2685bd75ec518f81
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -33,5 +33,6 @@ ClassTypes:
   Script: {instanceID: 0}
 SerializeReferenceClassIdentifiers: []
 Assets:
+- Assets/RemoteCharacters/CustomRacers/youmyim-forgotten-knight/WebRace.asset
 - Assets/RemoteCharacters/CustomRacers/youmyim-forgotten-knight/Model.prefab
 Dependencies: []

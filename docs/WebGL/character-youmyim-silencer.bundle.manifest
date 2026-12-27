@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.2f1
-CRC: 473716383
+CRC: 1634122840
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 7689acaa4169ab61d71bcc1de69d11da
+    Hash: 08529d01554df3da948a14e0380c9914
   TypeTreeHash:
     serializedVersion: 2
     Hash: 97045d010bbe0e878dca1c429d902a5f
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: baa3506f160d4a8ab3a5de105e41e33d
+    Hash: 5e3b659746eec6343c42b4a8ae72c201
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -34,4 +34,5 @@ ClassTypes:
 SerializeReferenceClassIdentifiers: []
 Assets:
 - Assets/RemoteCharacters/CustomRacers/youmyim-silencer/Model.prefab
+- Assets/RemoteCharacters/CustomRacers/youmyim-silencer/WebRace.asset
 Dependencies: []

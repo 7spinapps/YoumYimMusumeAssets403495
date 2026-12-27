@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.2f1
-CRC: 827461045
+CRC: 3661168373
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 9c2f21f0859269daae75c382cb75514c
+    Hash: ac53eababd040728be02cedb89882d0d
   TypeTreeHash:
     serializedVersion: 2
     Hash: a26bb4dc01b83c1fc89f521b2519a75f
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 28a7e43b166481b8821aacaadd6f9d6a
+    Hash: 3dac7c13b7593077a247f707697987b5
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -29,5 +29,6 @@ ClassTypes:
   Script: {instanceID: 0}
 SerializeReferenceClassIdentifiers: []
 Assets:
+- Assets/RemoteCharacters/CustomRacers/youmyim-assassin/WebRace.asset
 - Assets/RemoteCharacters/CustomRacers/youmyim-assassin/Model.prefab
 Dependencies: []
